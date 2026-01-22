@@ -1,14 +1,8 @@
-#ifndef FUNCIONARIO_H
-#define FUNCIONARIO_H
+#include <stdio.h>
+#include "funcionario.h"
 
-typedef struct {
-    int id;
-    char nome[50];
-    char cargo[30];
-    float salario;
-} Funcionario;
 
-// Apenas declara que a função existe
-void imprimeFuncionario(Funcionario f);
-
-#endif
+void imprimeFuncionario(Funcionario f) {
+    printf("ID: %d | Nome: %s | Cargo: %s | Salario: %.2f\n", 
+           f.id, f.nome, f.cargo, f.salario);
+}
